@@ -30,7 +30,7 @@ export const initDB = async () => {
         await pool.query(`
             CREATE TABLE IF NOT EXISTS events (
                 id SERIAL PRIMARY KEY,
-                title VARCHAR(255), 
+                title VARCHAR(255),  
                 description TEXT,
                 category VARCHAR(100) ,
                 date DATE,
